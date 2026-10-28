@@ -1,0 +1,6 @@
+build/
+.qtcreator/
+*.user
+*.autosave
+__pycache__/
+*.pyc
